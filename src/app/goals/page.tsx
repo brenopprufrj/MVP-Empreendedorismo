@@ -36,7 +36,7 @@ import { useAuth } from '@/lib/auth';
 import { useToast } from '@/hooks/use-toast';
 import { suggestMealsAction, updateUserGoals } from '@/lib/actions';
 import type { Meal } from '@/lib/types';
-import { Flame, Loader2, UtensilsCrossed } from 'lucide-react';
+import { Flame, Loader2, Sparkles, UtensilsCrossed } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 
