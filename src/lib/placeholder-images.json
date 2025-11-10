@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-fridge",
+      "description": "A person looking inside a well-stocked and organized refrigerator.",
+      "imageUrl": "https://images.unsplash.com/photo-1715521429066-bea44fb25041?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdG9ja2VkJTIwcmVmcmlnZXJhdG9yfGVufDB8fHx8MTc2MjgxMTgzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stocked refrigerator"
+    },
+    {
+      "id": "recipe-1",
+      "description": "A delicious and healthy-looking salad in a bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1692194741267-3df1119973ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoZWFsdGh5JTIwc2FsYWR8ZW58MHx8fHwxNzYyNzIxNjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy salad"
+    },
+    {
+      "id": "recipe-2",
+      "description": "A pan with sizzling chicken and vegetables.",
+      "imageUrl": "https://images.unsplash.com/photo-1757715375693-a98372cde4e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hpY2tlbiUyMHN0aXItZnJ5fGVufDB8fHx8MTc2Mjc4NjI0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken stir-fry"
+    },
+    {
+      "id": "recipe-3",
+      "description": "A stack of fluffy pancakes with berries.",
+      "imageUrl": "https://images.unsplash.com/photo-1585407698236-7a78cdb68dec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYW5jYWtlcyUyMGJlcnJpZXN8ZW58MHx8fHwxNzYyNzcxNjI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pancakes berries"
+    },
+    {
+      "id": "recipe-4",
+      "description": "A vibrant pasta dish with fresh tomatoes and basil.",
+      "imageUrl": "https://images.unsplash.com/photo-1628885405379-5d58de03edb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwYXN0YSUyMHRvbWF0b3xlbnwwfHx8fDE3NjI3NzE2MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta tomato"
+    },
+    {
+      "id": "recipe-5",
+      "description": "A hearty bowl of oatmeal with fruits and nuts.",
+      "imageUrl": "https://images.unsplash.com/photo-1649118173382-dad295004282?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvYXRtZWFsJTIwZnJ1aXR8ZW58MHx8fHwxNzYyODExODM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oatmeal fruit"
+    },
+    {
+      "id": "recipe-6",
+      "description": "A smoothie in a glass.",
+      "imageUrl": "https://images.unsplash.com/photo-1600718374662-0483d2b9da44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcnVpdCUyMHNtb290aGllfGVufDB8fHx8MTc2MjcwODc5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fruit smoothie"
+    }
+  ]
 }
