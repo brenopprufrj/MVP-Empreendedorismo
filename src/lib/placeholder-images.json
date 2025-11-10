@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-fridge",
-      "description": "A person looking inside a well-stocked and organized refrigerator.",
-      "imageUrl": "https://images.unsplash.com/photo-1715521429066-bea44fb25041?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdG9ja2VkJTIwcmVmcmlnZXJhdG9yfGVufDB8fHx8MTc2MjgxMTgzOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "stocked refrigerator"
+      "description": "A person looking inside a well-stocked and organized refrigerator full of healthy foods.",
+      "imageUrl": "https://images.unsplash.com/photo-1590815182688-34033a25a1b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoZWFsdGh5JTIwcmVmcmlnZXJhdG9yfGVufDB8fHx8MTc2Mjg5NzU3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy refrigerator"
     },
     {
       "id": "recipe-1",
